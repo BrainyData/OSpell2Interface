@@ -1,4 +1,4 @@
-On evClick     ;; Event Parameters - pRow( Itemreference )
+On evClick ## Event Parameters - pRow( Itemreference )
 	If ivCurList=kClosedList
 		Do ivClosedList.$loadcols()
 		Do ivOSpellObj.$openuserlex(ivLexName,ivLexType=kSpllLexTypeMemory) Returns ivLexID

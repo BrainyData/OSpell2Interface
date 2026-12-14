@@ -1,2 +1,2 @@
-On evDoubleClick     ;; Event Parameters - pRow ( Itemreference )
+On evDoubleClick ## Event Parameters - pRow ( Itemreference )
 	Do method doAction (kActChange)

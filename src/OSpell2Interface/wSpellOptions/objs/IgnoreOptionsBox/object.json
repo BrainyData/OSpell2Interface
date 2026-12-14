@@ -7,6 +7,9 @@
 		"alpha": 255,
 		"bordercolor": "RGB(0,0,0)",
 		"candropcursor": 0,
+		"componentinfo": {
+
+		},
 		"contextmenu": "",
 		"cursor": 0,
 		"desgroup": 0,
@@ -21,6 +24,7 @@
 		"effect": "kBorderChisel",
 		"enabled": true,
 		"fieldstyle": "CtrlGroupBox",
+		"fieldstylefocused": "",
 		"font": 4,
 		"fontsize": 9,
 		"fontstyle": "kBold",
@@ -32,7 +36,10 @@
 		"mouseevents": false,
 		"nodropcursor": 0,
 		"objlink": 0,
+		"osdropflags": "kOSDROPnone",
 		"rmouseevents": false,
+		"sidepanel": false,
+		"sidepanelmode": "kSidePanelModeNone",
 		"statusevents": false,
 		"text": {
 			"type": 0,
@@ -40,6 +47,7 @@
 		},
 		"textcolor": "kColorWindowText",
 		"tooltip": "",
+		"tooltippos": "kTooltipPosMouse",
 		"top": 9,
 		"userinfo": "",
 		"visible": true,

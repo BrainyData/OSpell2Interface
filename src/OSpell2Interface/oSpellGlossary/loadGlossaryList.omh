@@ -1,8 +1,8 @@
 
-;  create a sample glossary for our examples
+# create a sample glossary for our examples
 
-;  one could store a list or multiple lists in a DB and load it
-;  - the first time this method is called
+# one could store a list or multiple lists in a DB and load it
+# - the first time this method is called
 If not(ivGlossaryList.$linecount)
 	Do ivGlossaryList.$define(word,otherWord,isCalc,key)
 	Do ivGlossaryList.$add('myname','Joe Blocks',kFalse)
@@ -17,7 +17,7 @@ If not(ivGlossaryList.$linecount)
 	Do ivGlossaryList.$add('TIME',"jst(#T,'T:h:N.S A')",kTrue,'scT')
 End If
 
-;  assign glossary list to external if we have not done so already
+# assign glossary list to external if we have not done so already
 If not(ivGlossaryAssigned)
 	Calculate ivGlossaryAssigned as kTrue
 	Calculate $cinst.$glossary as ivGlossaryList

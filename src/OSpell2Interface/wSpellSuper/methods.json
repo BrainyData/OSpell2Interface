@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 8,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 5,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$event",
-		"ident": 10,
 		"order": 3,
 		"pvardefs": [
 
@@ -34,7 +31,6 @@
 	},
 	{
 		"name": "$control",
-		"ident": 0,
 		"order": 4,
 		"pvardefs": [
 
@@ -45,7 +41,6 @@
 	},
 	{
 		"name": "$cancheckwindow",
-		"ident": 3,
 		"order": 5,
 		"pvardefs": [
 
@@ -56,7 +51,6 @@
 	},
 	{
 		"name": "$cancheckfield",
-		"ident": 4,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -84,7 +78,6 @@
 	},
 	{
 		"name": "$getspelldata",
-		"ident": 1,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -162,7 +155,6 @@
 	},
 	{
 		"name": "$setspelldata",
-		"ident": 2,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -232,7 +224,6 @@
 	},
 	{
 		"name": "$nextlistcell",
-		"ident": 6,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -279,7 +270,6 @@
 	},
 	{
 		"name": "$setlistcell",
-		"ident": 7,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -326,7 +316,6 @@
 	},
 	{
 		"name": "$endspell",
-		"ident": 9,
 		"order": 12,
 		"pvardefs": [
 			{

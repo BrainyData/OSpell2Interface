@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$--- external messages ---",
-		"ident": 11,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$showerror",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 			{
@@ -53,7 +51,6 @@
 	},
 	{
 		"name": "$loadmemlex",
-		"ident": 1,
 		"order": 3,
 		"pvardefs": [
 			{
@@ -93,7 +90,6 @@
 	},
 	{
 		"name": "$savememlex",
-		"ident": 3,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -132,7 +128,6 @@
 	},
 	{
 		"name": "$replacetext",
-		"ident": 7,
 		"order": 5,
 		"pvardefs": [
 			{
@@ -166,7 +161,6 @@
 	},
 	{
 		"name": "$selecttext",
-		"ident": 8,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -192,7 +186,6 @@
 	},
 	{
 		"name": "$setlangoptions",
-		"ident": 9,
 		"order": 7,
 		"pvardefs": [
 			{
@@ -232,7 +225,6 @@
 	},
 	{
 		"name": "$--- other methods ---",
-		"ident": 10,
 		"order": 8,
 		"pvardefs": [
 
@@ -244,7 +236,6 @@
 	},
 	{
 		"name": "$initialize",
-		"ident": 0,
 		"order": 9,
 		"pvardefs": [
 
@@ -255,7 +246,6 @@
 	},
 	{
 		"name": "$setmemlexhandler",
-		"ident": 4,
 		"order": 10,
 		"pvardefs": [
 			{
@@ -273,7 +263,6 @@
 	},
 	{
 		"name": "$setreplacefield",
-		"ident": 5,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -291,7 +280,6 @@
 	},
 	{
 		"name": "$setselectfield",
-		"ident": 6,
 		"order": 12,
 		"pvardefs": [
 			{

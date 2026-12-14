@@ -6,7 +6,7 @@ Switch pAction
 		Do ivSuggestions.$loadcols()
 		Do ivSession.$blockreplaceword(ivSuggWord,pAction=kActChangeAll)
 		Calculate ivDone as kTrue
-	Case kActContinue     ;; Return the modified sentence to spell session. Spell checker will check sentence again.
+	Case kActContinue ## Return the modified sentence to spell session. Spell checker will check sentence again.
 		Calculate ivSession.$blocksentence as ivSentence
 		Calculate ivDone as kTrue
 	Case kActDelete

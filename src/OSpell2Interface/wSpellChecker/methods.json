@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 			{
@@ -19,7 +18,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 2,
 		"order": 2,
 		"pvardefs": [
 
@@ -30,7 +28,6 @@
 	},
 	{
 		"name": "$event",
-		"ident": 9,
 		"order": 3,
 		"pvardefs": [
 
@@ -41,7 +38,6 @@
 	},
 	{
 		"name": "$prompt",
-		"ident": 0,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -83,7 +79,6 @@
 	},
 	{
 		"name": "$iscancel",
-		"ident": 8,
 		"order": 5,
 		"pvardefs": [
 
@@ -94,7 +89,6 @@
 	},
 	{
 		"name": "setSentence",
-		"ident": 7,
 		"order": 6,
 		"pvardefs": [
 
@@ -105,7 +99,6 @@
 	},
 	{
 		"name": "setSuggestions",
-		"ident": 6,
 		"order": 7,
 		"pvardefs": [
 
@@ -116,7 +109,6 @@
 	},
 	{
 		"name": "setPrompt",
-		"ident": 4,
 		"order": 8,
 		"pvardefs": [
 			{
@@ -134,7 +126,6 @@
 	},
 	{
 		"name": "setButtonMode",
-		"ident": 3,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -152,7 +143,6 @@
 	},
 	{
 		"name": "doAction",
-		"ident": 5,
 		"order": 10,
 		"pvardefs": [
 			{

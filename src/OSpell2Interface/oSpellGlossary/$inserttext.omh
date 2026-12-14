@@ -1,5 +1,5 @@
-;  Inherited from .Spll.SpllGlossary
-;  $inserttext() insert $othertext in editor
+# Inherited from .Spll.SpllGlossary
+# $inserttext() insert $othertext in editor
 If ivIsOWrite
 	Do refActiveField.$::insert(kWriObjTypeText,$cinst.$othertext)
 Else

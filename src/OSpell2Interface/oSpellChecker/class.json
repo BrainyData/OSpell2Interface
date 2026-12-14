@@ -1,6 +1,8 @@
 {
 	"classtype": "kObjectclass",
-	"internalversion": 3,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 6,
 	"designtaskname": "Startup_Task",
 	"cvardefs": [
 		{
@@ -288,8 +290,12 @@
 		}
 	],
 	"properties": {
+		"canremotedebugwhenlocked": false,
 		"collectperformancedata": false,
 		"componenticon": 0,
+		"componentinfo": {
+
+		},
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:38",
 		"desc": "Main Spell-Check object",
@@ -297,10 +303,11 @@
 		"editordata": "",
 		"external": true,
 		"issupercomponent": false,
-		"moddate": "2018-02-09 09:29:00",
+		"moddate": "2023-03-20 13:02:40",
 		"selfcontained": false,
-		"showascheckedout": true,
+		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.40.00"
 	}
 }

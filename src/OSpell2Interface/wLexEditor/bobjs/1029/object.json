@@ -6,8 +6,13 @@
 		"align": "kLeftJst",
 		"backcolor": "kColor3DFace",
 		"backpattern": 15,
+		"bordercolor": "RGB(0,0,0)",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
+		"effect": "kBorderNone",
 		"fieldstyle": "CtrlLabel",
 		"font": 1,
 		"fontsize": 0,
@@ -15,6 +20,7 @@
 		"forecolor": "kColor3DFace",
 		"height": 13,
 		"left": 68,
+		"linestyle": 1,
 		"objlink": 50462721,
 		"text": "C",
 		"textcolor": "kColorWindowText",

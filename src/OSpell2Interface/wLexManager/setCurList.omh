@@ -11,14 +11,14 @@ If pWhich=kClosedList
 	Calculate $cwind.$objs.Delete.$text as kStrDeleteLeft
 	Calculate $cwind.$objs.Edit.$text as kStrEditLeft
 	Calculate ivOpenList.$line as 0
-	Redraw {OpenList}
+	Redraw OpenList
 Else
 	Set reference theList to ivOpenList
 	Calculate $cwind.$objs.OpenClose.$text as kStrCloseRight
 	Calculate $cwind.$objs.Delete.$text as kStrDeleteRight
 	Calculate $cwind.$objs.Edit.$text as kStrEditRight
 	Calculate ivClosedList.$line as 0
-	Redraw {ClosedList}
+	Redraw ClosedList
 End If
 Do theList.$loadcols()
 Calculate $cwind.$objs.OpenClose.$enabled as theList.$line>0

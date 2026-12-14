@@ -1,15 +1,18 @@
 {
 	"classtype": "kSystemtable",
-	"internalversion": 3,
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 5,
 	"nextident": 15,
 	"properties": {
 		"componenttype": "kCompStoreHidden",
 		"createdate": "2010-04-23 14:07:37",
 		"desc": "",
 		"external": false,
-		"moddate": "2018-02-09 09:29:00",
-		"showascheckedout": true,
+		"moddate": "2019-02-18 15:04:45",
+		"showascheckedout": false,
 		"userinfo": "",
+		"vcsrevision": 0,
 		"version": "4.00.02"
 	},
 	"styles": [

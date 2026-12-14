@@ -1,7 +1,6 @@
 [
 	{
 		"name": "*** Public Methods",
-		"ident": 20,
 		"order": 1,
 		"pvardefs": [
 
@@ -13,7 +12,6 @@
 	},
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 2,
 		"pvardefs": [
 
@@ -58,7 +56,6 @@
 	},
 	{
 		"name": "$installmenu",
-		"ident": 17,
 		"order": 4,
 		"pvardefs": [
 
@@ -69,7 +66,6 @@
 	},
 	{
 		"name": "$removemenu",
-		"ident": 18,
 		"order": 5,
 		"pvardefs": [
 
@@ -80,7 +76,6 @@
 	},
 	{
 		"name": "$setmenu",
-		"ident": 33,
 		"order": 6,
 		"pvardefs": [
 			{
@@ -98,7 +93,6 @@
 	},
 	{
 		"name": "$loadoptions",
-		"ident": 16,
 		"order": 7,
 		"pvardefs": [
 
@@ -122,7 +116,6 @@
 	},
 	{
 		"name": "$saveoptions",
-		"ident": 15,
 		"order": 8,
 		"pvardefs": [
 
@@ -133,7 +126,6 @@
 	},
 	{
 		"name": "$setlanguage",
-		"ident": 14,
 		"order": 9,
 		"pvardefs": [
 			{
@@ -171,7 +163,6 @@
 	},
 	{
 		"name": "$getlanguagelist",
-		"ident": 27,
 		"order": 10,
 		"pvardefs": [
 
@@ -182,7 +173,6 @@
 	},
 	{
 		"name": "$buildalllanglist",
-		"ident": 26,
 		"order": 11,
 		"pvardefs": [
 			{
@@ -200,7 +190,6 @@
 	},
 	{
 		"name": "$openuserlex",
-		"ident": 24,
 		"order": 12,
 		"pvardefs": [
 			{
@@ -232,7 +221,6 @@
 	},
 	{
 		"name": "$closeuserlex",
-		"ident": 25,
 		"order": 13,
 		"pvardefs": [
 			{
@@ -256,7 +244,6 @@
 	},
 	{
 		"name": "$createuserlex",
-		"ident": 29,
 		"order": 14,
 		"pvardefs": [
 			{
@@ -302,7 +289,6 @@
 	},
 	{
 		"name": "$deleteuserlex",
-		"ident": 28,
 		"order": 15,
 		"pvardefs": [
 			{
@@ -328,7 +314,6 @@
 	},
 	{
 		"name": "$getuserlexlists",
-		"ident": 32,
 		"order": 16,
 		"pvardefs": [
 			{
@@ -388,7 +373,6 @@
 	},
 	{
 		"name": "$promptspellwindow",
-		"ident": 41,
 		"order": 17,
 		"pvardefs": [
 			{
@@ -428,7 +412,6 @@
 	},
 	{
 		"name": "$openspellwindow",
-		"ident": 40,
 		"order": 18,
 		"pvardefs": [
 			{
@@ -448,7 +431,6 @@
 	},
 	{
 		"name": "$openoptionswindow",
-		"ident": 19,
 		"order": 19,
 		"pvardefs": [
 
@@ -459,7 +441,6 @@
 	},
 	{
 		"name": "$openlexmanagerwindow",
-		"ident": 23,
 		"order": 20,
 		"pvardefs": [
 
@@ -476,7 +457,6 @@
 	},
 	{
 		"name": "$openlexeditorwindow",
-		"ident": 31,
 		"order": 21,
 		"pvardefs": [
 			{
@@ -510,7 +490,6 @@
 	},
 	{
 		"name": "$checkdata",
-		"ident": 30,
 		"order": 22,
 		"pvardefs": [
 			{
@@ -572,7 +551,6 @@
 	},
 	{
 		"name": "$checkfield",
-		"ident": 21,
 		"order": 23,
 		"pvardefs": [
 			{
@@ -687,7 +665,6 @@
 	},
 	{
 		"name": "$checkwindow",
-		"ident": 22,
 		"order": 24,
 		"pvardefs": [
 			{
@@ -725,7 +702,6 @@
 	},
 	{
 		"name": "$endcheck",
-		"ident": 38,
 		"order": 25,
 		"pvardefs": [
 			{
@@ -743,7 +719,6 @@
 	},
 	{
 		"name": "$setmemlexhandler",
-		"ident": 37,
 		"order": 26,
 		"pvardefs": [
 			{
@@ -761,7 +736,6 @@
 	},
 	{
 		"name": "*** Public Properties",
-		"ident": 11,
 		"order": 27,
 		"pvardefs": [
 
@@ -773,7 +747,6 @@
 	},
 	{
 		"name": "$langlexpath",
-		"ident": 2,
 		"order": 28,
 		"pvardefs": [
 
@@ -784,7 +757,6 @@
 	},
 	{
 		"name": "$langlexpath.$assign",
-		"ident": 3,
 		"order": 29,
 		"pvardefs": [
 			{
@@ -802,7 +774,6 @@
 	},
 	{
 		"name": "$langlexpath.$canassign",
-		"ident": 4,
 		"order": 30,
 		"pvardefs": [
 
@@ -813,7 +784,6 @@
 	},
 	{
 		"name": "$userlexpath",
-		"ident": 5,
 		"order": 31,
 		"pvardefs": [
 
@@ -824,7 +794,6 @@
 	},
 	{
 		"name": "$userlexpath.$assign",
-		"ident": 6,
 		"order": 32,
 		"pvardefs": [
 			{
@@ -842,7 +811,6 @@
 	},
 	{
 		"name": "$userlexpath.$canassign",
-		"ident": 7,
 		"order": 33,
 		"pvardefs": [
 
@@ -853,7 +821,6 @@
 	},
 	{
 		"name": "$optionsfile",
-		"ident": 8,
 		"order": 34,
 		"pvardefs": [
 
@@ -864,7 +831,6 @@
 	},
 	{
 		"name": "$optionsfile.$assign",
-		"ident": 9,
 		"order": 35,
 		"pvardefs": [
 			{
@@ -882,7 +848,6 @@
 	},
 	{
 		"name": "$optionsfile.$canassign",
-		"ident": 10,
 		"order": 36,
 		"pvardefs": [
 
@@ -893,7 +858,6 @@
 	},
 	{
 		"name": "$title",
-		"ident": 34,
 		"order": 37,
 		"pvardefs": [
 
@@ -904,7 +868,6 @@
 	},
 	{
 		"name": "$title.$assign",
-		"ident": 35,
 		"order": 38,
 		"pvardefs": [
 			{
@@ -922,7 +885,6 @@
 	},
 	{
 		"name": "$title.$canassign",
-		"ident": 36,
 		"order": 39,
 		"pvardefs": [
 
@@ -933,7 +895,6 @@
 	},
 	{
 		"name": "*** Private Methods",
-		"ident": 12,
 		"order": 40,
 		"pvardefs": [
 
@@ -945,7 +906,6 @@
 	},
 	{
 		"name": "initialize",
-		"ident": 0,
 		"order": 41,
 		"pvardefs": [
 
@@ -956,7 +916,6 @@
 	},
 	{
 		"name": "buildLanguageList",
-		"ident": 13,
 		"order": 42,
 		"pvardefs": [
 
@@ -980,7 +939,6 @@
 	},
 	{
 		"name": "$init",
-		"ident": 39,
 		"order": 43,
 		"pvardefs": [
 

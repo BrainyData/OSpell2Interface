@@ -6,6 +6,9 @@
 		"backcolor": "kColor3DFace",
 		"backpattern": 15,
 		"bordercolor": "kColorFrame",
+		"componentinfo": {
+
+		},
 		"designactive": true,
 		"edgefloat": "kEFnone",
 		"effect": "kBorderSingleInset",

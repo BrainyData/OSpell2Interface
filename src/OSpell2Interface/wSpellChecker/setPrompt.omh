@@ -8,4 +8,4 @@ Switch pMode
 	Case kSpllRsltUncappedWord
 		Calculate ivPrompt as kStrUncapped
 End Switch
-Redraw {Prompt}
+Redraw Prompt

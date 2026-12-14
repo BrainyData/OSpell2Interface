@@ -1,6 +1,6 @@
 Calculate path as $clib.$pathname
 Do FileOps.$splitpathname(path,drive,path,file,ext)
-;  X917 (path,drive,path)
+# X917 (path,drive,path)
 Calculate path as con(drive,path)
 Calculate pathSep as mid(path,len(path),1)
 

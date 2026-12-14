@@ -1,4 +1,4 @@
-On evClick     ;; Event Parameters - pRow( Itemreference )
+On evClick ## Event Parameters - pRow( Itemreference )
 	Switch ivButtonMode
 		Case kModeSuggest
 			Calculate ivSpllResult as kSpllRsltMisspelledWord

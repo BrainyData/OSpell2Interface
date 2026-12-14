@@ -1,7 +1,6 @@
 [
 	{
 		"name": "$construct",
-		"ident": 1,
 		"order": 1,
 		"pvardefs": [
 
@@ -12,7 +11,6 @@
 	},
 	{
 		"name": "$destruct",
-		"ident": 12,
 		"order": 2,
 		"pvardefs": [
 
@@ -23,7 +21,6 @@
 	},
 	{
 		"name": "$initialize",
-		"ident": 13,
 		"order": 3,
 		"pvardefs": [
 
@@ -34,7 +31,6 @@
 	},
 	{
 		"name": "$setfield",
-		"ident": 0,
 		"order": 4,
 		"pvardefs": [
 			{
@@ -109,7 +105,6 @@
 	},
 	{
 		"name": "$--- overridden methods ---",
-		"ident": 10,
 		"order": 5,
 		"pvardefs": [
 
@@ -121,7 +116,6 @@
 	},
 	{
 		"name": "$firstkey",
-		"ident": 9,
 		"order": 6,
 		"pvardefs": [
 
@@ -132,7 +126,6 @@
 	},
 	{
 		"name": "$word",
-		"ident": 4,
 		"order": 7,
 		"pvardefs": [
 
@@ -143,7 +136,6 @@
 	},
 	{
 		"name": "$inserttext",
-		"ident": 2,
 		"order": 8,
 		"pvardefs": [
 
@@ -154,7 +146,6 @@
 	},
 	{
 		"name": "$evaluatetext",
-		"ident": 3,
 		"order": 9,
 		"pvardefs": [
 
@@ -171,7 +162,6 @@
 	},
 	{
 		"name": "$beginreplace",
-		"ident": 5,
 		"order": 10,
 		"pvardefs": [
 
@@ -182,7 +172,6 @@
 	},
 	{
 		"name": "$endreplace",
-		"ident": 6,
 		"order": 11,
 		"pvardefs": [
 
@@ -193,7 +182,6 @@
 	},
 	{
 		"name": "--- private methods ---",
-		"ident": 11,
 		"order": 12,
 		"pvardefs": [
 
@@ -205,7 +193,6 @@
 	},
 	{
 		"name": "loadGlossaryList",
-		"ident": 7,
 		"order": 13,
 		"pvardefs": [
 
@@ -243,7 +230,6 @@
 	},
 	{
 		"name": "unloadGlossaryList",
-		"ident": 8,
 		"order": 14,
 		"pvardefs": [
 
